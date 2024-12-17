@@ -1,4 +1,4 @@
-# Custom Live2D
+## Introduction
 In this mod, you can add your own Custom Live2Ds (Recollection Lobbies) besides [Live2D Repository](https://github.com/WilloIzCitron/ArchiveDustryLive2DRepo/releases). 
 
 This feature was in development, it will be released in version 1.5.
