@@ -34,7 +34,7 @@ The name must match in the metadata, especially on `name` value
 name: characterName
 displayName: Character Name
 author: Author
-description: Lorem ipsum donor sir amet
+description: Lorem ipsum dolor sit amet
 frameSpeed: 1f
 isSoundTrackLocal: true
 localSoundTrack: fightForJustice
