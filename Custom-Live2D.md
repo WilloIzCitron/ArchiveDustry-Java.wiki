@@ -48,3 +48,27 @@ localSoundTrack: fightForJustice
 - `frameSpeed`: Play speed of Recollection Lobby (Animated Background), how fast could it run.
 - `isSoundTrackLocal`: boolean that Live2D package use internal mod soundtrack as main menu music.
 - `localSoundTrack`:  music name of local mod soundtrack.
+
+## Frames
+
+To generate frames from a video, you must have a video to frame tool, you can do it online or offline.
+
+### EzGif
+for EzGif user, your video must be 200mb maximum to convert, It take so much time for publish your video to their server. After that, adjust the duration of video it could match for a loop, also adjust the framerate to 10fps for less frames and `/l2d/` folder size, but it isn't smooth enough. if you want to make it smooth, you can choose between 20-30fps. it produces more frames and the folder size bigger. If you feel not smooth enough, EXCEED THE FRAMERATE INTO 60FPS FOR YOUR PC'S DEATH TORMENT.
+
+### Import Existing Frames From Other Project
+For *NekoUI/BetMC UI* user, you can import the frames to *ArchiveDustry* with extract the .mcpack and find the subpack that contains frames inside:
+
+- BetMC UI: \subpacks\<res>\betmc_background\betmc_background_frame -> betmc_image_[numeric frame order]_frame.png
+- NekoUI:  \subpacks\<packs>\.hans_common_files\.hans_animated_background -> hans_common_[numeric frame order].png
+
+You must rename it again to work in *ArchiveDustry*.
+
+### Frame Folder
+After got some frames, it was named by the service that converted video to frame in default. You must rename it with *regex* power. I use PowerRename from Powertoys to rename all the frames into number-based frame name. the index must be started from 1 not 0.
+
+This is example the frame name looks like:
+- 1.png
+- 2.png
+- 3.png
+- etc..
