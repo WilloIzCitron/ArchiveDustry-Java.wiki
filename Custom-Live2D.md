@@ -24,7 +24,7 @@ Put these .zip file on:
 - Windows: %appdata%/Mindustry/live2d/
 - MacOS: ~/Library/Application Support/Mindustry/live2d/
 
-For naming of the .zip file, Recommended to use camel style naming:
+For naming of the .zip file, Recommended to use camelCase style naming:
 
 - Yes: `takanashiHoshino.zip`
 - No: `Takanashi Hoshino.zip`
