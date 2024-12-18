@@ -15,7 +15,7 @@ live2d.zip
 └── live2d.hjson / live2d.json
 ```
 - `l2d`: folder that contains of frames
-- `soundtrack.ogg / soundtrack.mp3`: custom soundtrack/music. if "isSoundTrackLocal" is false, It will loads. Support `.ogg` and `.mp3` file.
+- `soundtrack.ogg / soundtrack.mp3`: custom soundtrack/music. if "isSoundTrackLocal" is false, It will load. Support `.ogg` and `.mp3` file.
 - `live2d.hjson / live2d.json`: Live2D(Recollection Lobby) metadata. You can use `hjson`, that act like as `json` did.
 
 Put these .zip file on:
