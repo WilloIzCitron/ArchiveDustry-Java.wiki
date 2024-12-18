@@ -19,10 +19,10 @@ live2d.zip
 - `live2d.hjson / live2d.json`: Live2D(Recollection Lobby) metadata. You can use `hjson`, that act like as `json` did.
 
 Put these .zip file on:
-- Linux: ~/.local/share/Mindustry/live2d/
-- Steam: steam/steamapps/common/Mindustry/live2d/
-- Windows: %appdata%/Mindustry/live2d/
-- MacOS: ~/Library/Application Support/Mindustry/live2d/
+- Linux: `~/.local/share/Mindustry/live2d/`
+- Steam: `steam/steamapps/common/Mindustry/live2d/`
+- Windows: `%appdata%/Mindustry/live2d/`
+- MacOS: `~/Library/Application Support/Mindustry/live2d/`
 
 For naming of the .zip file, Recommended to use camelCase style naming:
 
@@ -60,14 +60,14 @@ for EzGif user, your video must be 200mb maximum to convert, It take so much tim
 For *NekoUI/BetMC UI* user, you can import the frames to *ArchiveDustry* with extract the .mcpack and find the subpack that contains frames inside:
 
 - BetMC UI:
-/subpacks/\<res>/betmc_background/betmc_background_frame -> betmc_image_[numeric frame order]_frame.png
+`/subpacks/<res>/betmc_background/betmc_background_frame -> betmc_image_[numeric frame order]_frame.png`
 
 - NekoUI: 
-/subpacks/\<packs>/.hans_common_files/.hans_animated_background -> hans_common_[numeric frame order].png
+`/subpacks/<packs>/.hans_common_files/.hans_animated_background -> hans_common_[numeric frame order].png`
 
 You must rename it again to work in *ArchiveDustry*.
 
-### Frame Folder
+### Frame Naming
 After got some frames, it was named by the service that converted video to frame in default. You must rename it with *regex* power. I use PowerRename from Powertoys to rename all the frames into number-based frame name. the index must be started from 1 not 0.
 
 This is example the frame name looks like:
@@ -75,3 +75,5 @@ This is example the frame name looks like:
 - 2.png
 - 3.png
 - etc..
+
+All the frames are inside in `/l2ds/` folder
