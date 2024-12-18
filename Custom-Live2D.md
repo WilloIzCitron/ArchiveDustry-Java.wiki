@@ -1,7 +1,7 @@
 ## Introduction
 In this mod, you can add your own Custom Live2Ds (Recollection Lobbies) besides [Live2D Repository](https://github.com/WilloIzCitron/ArchiveDustryLive2DRepo/releases).
 
-This guide also related/similar with Farhan's NekoUI and [BetSoi2411's BetMC UI](https://github.com/BetMC2411/BetMC_UI/), can be applicable on this mod.
+This guide also related/similar with Farhan's NekoUI and [BetSoi2411's BetMC UI](https://github.com/BetMC2411/BetMC_UI/) which It could be applicable on this mod.
 
 This feature was in development, it will be released in version 1.5.
 
