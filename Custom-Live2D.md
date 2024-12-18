@@ -60,10 +60,10 @@ for EzGif user, your video must be 200mb maximum to convert, It take so much tim
 For *NekoUI/BetMC UI* user, you can import the frames to *ArchiveDustry* with extract the .mcpack and find the subpack that contains frames inside:
 
 - BetMC UI:
-/subpacks/<res>/betmc_background/betmc_background_frame -> betmc_image_[numeric frame order]_frame.png
+/subpacks/\<res>/betmc_background/betmc_background_frame -> betmc_image_[numeric frame order]_frame.png
 
 - NekoUI: 
-/subpacks/<packs>/.hans_common_files/.hans_animated_background -> hans_common_[numeric frame order].png
+/subpacks/\<packs>/.hans_common_files/.hans_animated_background -> hans_common_[numeric frame order].png
 
 You must rename it again to work in *ArchiveDustry*.
 
