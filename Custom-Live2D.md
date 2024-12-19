@@ -68,7 +68,7 @@ For *NekoUI/BetMC UI* user, you can import the frames to *ArchiveDustry* with ex
 You must rename it again to work in *ArchiveDustry*.
 
 ### Frame Naming
-After got some frames, it was named by the service that converted video to frame in default. You must rename it with *regex* power. I use PowerRename from Powertoys to rename all the frames into number-based frame name. the index must be started from 1 not 0.
+After got some frames, it was named by the service that converted video to frame in default. You must rename it with *regex* power. I use PowerRename from Powertoys to rename all of the frames into number-based frame name. the index must be started from 1 not 0.
 
 This is example the frame name looks like:
 - 1.png
