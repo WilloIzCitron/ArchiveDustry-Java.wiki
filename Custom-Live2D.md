@@ -56,6 +56,9 @@ To generate frames from a video, you must have a video to frame tool, you can do
 ### EzGif
 for EzGif user, your video must be 200mb maximum to convert, It take so much time for publish your video to their server. After that, adjust the duration of video it could match for a loop, also adjust the framerate to 10fps for less frames and `/l2d/` folder size, but it isn't smooth enough. if you want to make it smooth, you can choose between 20-30fps. it produces more frames and the folder size bigger. If you feel not smooth enough, EXCEED THE FRAMERATE INTO 60FPS FOR YOUR PC'S DEATH TORMENT.
 
+#### Resolution
+Resolution of the frames affects on memory comsumption and zip size, please adjust the frames into intended sizes, such as HD and FHD Resolution. IF YOU DID 4K, YOU'RE DOOMED.
+
 ### Import Existing Frames From Other Project
 For *NekoUI/BetMC UI* user, you can import the frames to *ArchiveDustry* with extract the .mcpack and find the subpack that contains frames inside:
 
