@@ -79,7 +79,7 @@ This is example the frame name looks like:
 
 All the frames are inside in `/l2ds/` folder
 
-### Publishing
+## Publishing
 If you completed all of the guide, pack all of files (/l2d/, live2d.(h)json and soundtrack.ogg/soundtrack.mp4(optional)) into a zip file, the zip filename must same as name inside of metadata.
 
 for Publishing, you can publish your pack on:
